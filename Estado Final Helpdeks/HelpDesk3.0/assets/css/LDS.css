@@ -1,0 +1,144 @@
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 10px;
+  gap: 10px;
+}
+
+.content-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: 450px;
+  flex-shrink: 0;
+}
+
+.croquis-container {
+  position: relative;
+  width:100%;
+  max-width: 754px;
+  margin: 0 auto;
+}
+
+.croquis-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.croquis-inner {
+  width: 100%;
+  height: auto;
+}
+
+.croquis-button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.croquis-button {
+  position: absolute;
+  padding: 4px 10px;
+  font-size: 12px;
+  background-color: rgba(163, 70, 255, 0.85);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+  white-space: nowrap;
+}
+
+.croquis-button:hover {
+  background-color: rgba(255, 212, 70, 0.85); 
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.cerrar {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* fila 1*/
+.pc-4  { top: 68.5%; left: 61%; }
+.pc-3  { top: 68.5%; left: 68.5%; }
+.pc-2  { top: 69%; left: 79%; }
+.pc-1  { top: 69%; left: 87%; }
+
+/* fila 2*/
+.pc-8 { top: 42%; left: 61%; }
+.pc-7 { top: 42%; left: 69%; }
+.pc-6 { top: 42%; left: 79%; }
+.pc-5 { top: 42%; left: 87.5%; }
+
+.pc-12  { top: 43.5%; left: 13.2%; }
+.pc-11 { top: 43.5%; left: 22%; }
+.pc-10 { top: 43.5%; left: 32%; }
+.pc-9 { top: 43.5%; left: 41%; }
+
+
+/* fila 3*/
+.pc-20 { top: 18.6%; left: 12.9%; }
+.pc-19 { top: 19%; left: 21.5%; }
+.pc-18 { top: 18.6%; left: 30%; }
+.pc-17 { top: 18.6%; left: 39%; }
+
+.pc-13 { top: 18%; left: 86.5%; }
+.pc-14 { top: 18%; left: 78.5%; }
+.pc-15{ top: 18.6%; left: 69%; }
+.pc-16 { top: 18.6%; left: 61%; }
+
+
+@media (max-width: 754px) {
+  .croquis-container {
+    width: 100%;
+    height: auto;
+    overflow: auto;
+  }
+ }
+  @media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .content-form {
+    width: 100%;
+  }
+
+  .croquis-container {
+    max-width: 100%;
+  }
+}

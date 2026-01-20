@@ -1,0 +1,123 @@
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 10px;
+  gap: 80px;
+}
+
+.content-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: 450px;
+  flex-shrink: 0;
+}
+
+.croquis-container {
+  position: relative;
+  width: 754px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.croquis-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.croquis-button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.croquis-button {
+  position: absolute;
+  padding: 4px 10px;
+  font-size: 12px;
+  background-color: rgba(51, 54, 224, 0.85);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+}
+
+.croquis-button:hover {
+  background-color: rgba(43, 3, 219, 0.95);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.cerrar {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Posiciones reales en px según la imagen */
+
+.pc-1 { top:390px; left: 200px; }
+.pc-2 { top: 390px; left: 277px; }
+.pc-3 { top: 390px; left: 345px; }
+.pc-4  { top: 390px; left: 425px; }
+.pc-5  { top: 390px; left: 487px; }
+.pc-6  { top: 390px; left: 565px; }
+.pc-7  { top: 390px; left: 635px; }
+
+/* Segunda fila */
+
+.pc-8  { top: 253px; left: 135px; }
+.pc-9  { top: 253px; left: 200px; }
+.pc-10 { top: 253px; left: 277px; }
+.pc-11 { top: 253px; left: 345px; }
+.pc-12 { top: 253px; left: 425px; }
+.pc-13 { top: 253px; left: 487px; }
+.pc-14 { top: 253px; left: 565px; }
+.pc-15 { top: 253px; left: 630px; }
+
+/* Segunda fila */
+.pc-16 { top: 105px; left: 285px; }
+.pc-17 { top: 105px; left: 355px; }
+.pc-18 { top: 105px; left: 425px; }
+.pc-19 { top: 105px; left: 487px; }
+.pc-20 { top: 105px; left: 570px; }
+.pc-21 { top: 105px; left: 630px; }
+
+
+@media (max-width: 754px) {
+  .croquis-container {
+    width: 100%;
+    height: auto;
+    overflow: auto;
+  }
+ }

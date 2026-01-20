@@ -1,0 +1,115 @@
+<style>
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 40px;
+  gap: 80px;
+}
+
+.content-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: 450px;
+  flex-shrink: 0;
+}
+
+.croquis-container {
+  position: relative;
+  width: 754px;
+  height: 516px;
+  flex-shrink: 0;
+}
+
+.croquis-container {
+  position: relative;
+  width: 754px;
+}
+
+.croquis-inner {
+  position: absolute;
+  transform: scale(0.4);
+  transform-origin: top left;
+  width: 754px;
+  height: 516px; /* ¡Usa la altura real de la imagen! */
+}
+
+.croquis-button {
+  position: absolute;
+  padding: 4px 10px;
+  font-size: 12px;
+  background-color: rgba(51, 54, 224, 0.85);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+  /* remove or adjust this */
+  /* transform: translate(-50%, -50%); */
+}
+
+.croquis-button:hover {
+  background-color: rgba(43, 3, 219, 0.95);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.cerrar {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* fila 1*/
+.pc-8  { top: 46.5%; left: 15.2%; }
+.pc-7  { top: 46.5%; left: 26%; }
+.pc-6  { top: 46.5%; left: 34.5%; }
+.pc-5  { top: 46.5%; left: 42.5%; }
+.pc-4  { top: 46.5%; left: 69%; }
+.pc-3  { top: 46.5%; left: 80%; }
+.pc-2  { top: 46.5%; left: 86.5%; }
+.pc-1  { top: 46.5%; left: 97.7%; }
+
+/* fila 2*/
+.pc-14 { top: 19%; left: 15.2%; }
+.pc-13 { top: 19%; left: 25.5%; }
+.pc-12 { top: 19%; left: 32.5%; }
+.pc-11 { top: 19%; left: 42.5%; }
+.pc-10 { top: 19%; left: 69%; }
+.pc-9 { top: 19%; left: 80%; }
+
+
+@media (max-width: 754px) {
+  .croquis-container {
+    width: 100%;
+    height: auto;
+    overflow: auto;
+  }
+ }

@@ -1,0 +1,127 @@
+@import url('header.css');
+@import url('footer.css');
+@import url('modal.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow-y: auto;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.report-container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 95%;
+    max-width: 1600px;
+    
+    /* Nuevo: permitir scroll interno si hay demasiados reportes */
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.report-header {
+    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.report-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+.report-item {
+    align-items: center;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    padding: 12px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.report-item:hover {
+    background-color: #e6f7e6;
+}
+
+.report-item .tecnico {
+    font-size: 13px;
+    text-align: left;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.actions button {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Estilo para prioridad */
+.prioridad {
+    padding: 4px 8px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+
+.prioridad.p1 { background-color: #2ecc71; }   /* Muy baja */
+.prioridad.p2 { background-color: #f1c40f; color: black; } /* Baja */
+.prioridad.p3 { background-color: #e67e22; }   /* Alta */
+.prioridad.p4 { background-color: #e74c3c; }   /* Crítica */
+
+/* Estado de asignación */
+.estado {
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+    text-align: center;
+}
+
+.estado.asignado {
+    border: 2px solid #27ae60;
+    color: #27ae60;
+}
+
+.estado.sin-asignar {
+    border: 2px solid #7f8c8d;
+    color: #7f8c8d;
+}
